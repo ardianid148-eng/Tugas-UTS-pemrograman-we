@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dina Ardiani | Desaine Grafis dan Kreasi Tangan</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --bg-cream: #f8f1e3;
+        }
+        
+        body {
+            font-family: 'Georgia', serif;
+            background-color: var(--bg-cream);
+            overflow: hidden;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .full-slide {
+            min-height: 100vh;
+            display: none;
+            align-items: center;
+            padding: 90px 0 60px;
+        }
+
+        .full-slide.active {
+            display: flex;
+        }
+
+        .navbar {
+            background-color: rgba(248, 241, 227, 0.98);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+        }
+
+        .section-title {
+            font-size: 4rem;
+            font-weight: 400;
+            letter-spacing: -2px;
+        }
+
+        .accent-text {
+            color: #d4a373;
+        }
+
+        .nav-link {
+            font-weight: 500;
+            color: #333;
+            cursor: pointer;
+        }
+
+        .nav-link.active {
+            color: #d4a373;
+            border-bottom: 3px solid #d4a373;
+        }
+
+        img {
+            max-height: 75vh;
+            object-fit: cover;
+            border-radius: 8px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4" href="#">Dina Ardiani</a>
+            <div class="navbar-nav mx-auto">
+                <a class="nav-link mx-3 active" data-slide="home">Beranda</a>
+                <a class="nav-link mx-3" data-slide="about">Latar Belakang</a>
+                <a class="nav-link mx-3" data-slide="process">Proses Kreatif</a>
+                <a class="nav-link mx-3" data-slide="quote">Inspirasi</a>
+                <a class="nav-link mx-3" data-slide="poster">Poster Inspiratif</a>
+                <a class="nav-link mx-3" data-slide="contact">Kerjasama</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Slide 1: Beranda -->
+    <section id="home" class="full-slide active">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7">
+                    <h1 class="display-1 fw-light mb-3" style="font-size: 5.5rem; line-height: 1.1;">
+                        Dina<br>Ardiani
+                    </h1>
+                    <p class="fs-3 text-muted mb-4">Desainer Grafis dan Kerajinan Tangan</p>
+                </div>
+                <div class="col-lg-5 text-center">
+                    <img src="tiga.jpeg" alt="Dina Ardiani" class="img-fluid">
+                </div>
+            </div>
+            
+           
+        </div>
+    </section>
+
+    <!-- Slide 2: Latar Belakang -->
+    <section id="about" class="full-slide">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="section-title">Latar Belakang</h2>
+                    <div class="mt-4">
+                        <p class="lead">
+                            Saya adalah mahasiswa Universita Hamzanwadi jurusan P.Informatika yang memiliki minat dalam bidang kreasi tangan serta desain grafis, pengembangan web, dan teknologi informasi.
+                        </p>
+                        <p>
+                            Saya senang menciptakan karya yang menarik dan fungsional. Dengan pendekatan yang teliti dan kreatif, saya berusaha menghasilkan desain dan kerajinan yang indah di pandang dan juga efektif dalam menyampaikan pesan.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img src="empat.jpeg" alt="Dina Ardiani" class="img-fluid">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 3: Proses Kreatif -->
+    <section id="process" class="full-slide">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6">
+                    <h4 class="section-title">Proses Kreatif</h4>
+                    
+                    <div class="mt-5">
+                        <h5>MEMBUAT KARTU NAMA DAN KERAJINAN TANGAN</h5>
+                        <p>Poto kartu nama dan kerajinan tangan yang pernah saya buat.</p>
+                        <div class="row g-4 mt-4">
+                            <div class="col-6">
+                                <img src="kartu n.jpeg" alt="Fort Marion Poster" class="img-fluid">
+                            </div>
+                            <div class="col-6">
+                                <img src="bunga.jpeg" alt="See America Poster" class="img-fluid">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="mt-6">
+                        <h5>MEMBUAT RANCANGAN UX</h5>
+                        <p>Saya pernah membuat rancangan ux tentang aplikasi smart belajar untuk mempermudah siswa belajar dimana saja dan kapantun.</p>
+                        
+                        <div class="mt-5">
+                            
+                            <div class="row g-4 mt-9">
+                                <div class="col-6">
+                                    <img src="projek 1.jpeg" alt="Puerto Rico Poster" class="img-fluid">
+                                </div>
+                                <div class="col-6">
+                                    <img src="projek 2.jpeg" alt="Bermuda Poster" class="img-fluid">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 4: Quote -->
+    <section id="quote" class="full-slide">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5">
+                    <img src="https://picsum.photos/id/201/600/500" alt="Hand writing" class="img-fluid">
+                </div>
+                <div class="col-lg-7">
+                    <div class="ps-lg-5">
+                        <p class="display-5 fw-light mt-4" style="line-height: 1.3;">
+                            Seni baik berasal dari tangan, setiap seni luar biasa berasal dari hati.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 5: Poster Inspiratif -->
+    <section id="poster" class="full-slide">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6">
+                    <h3 class="section-title mb-4">Penghargaan Inspiratif</h3>
+                    
+                    <div class="mt-4">
+                        <img src="inspiratif.jpeg" alt="Harriet Tubman Poster" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-lg-6 d-flex align-items-center">
+                    <div>
+                        <h3 class="fw-light">Penghargaan</h3>
+                        <p class="text-muted">Penghargaan serta apreasi dari kampus</p>
+                        <p>
+                            Penghargaan berupa piala dan sejumlah uang Serta apreasi dari kampus berupa poster yang di upload di Instagram resmi milik Universitas Hamzanwadi 
+                            Karena telah meraih juara 1 di ajak kreasi rekanita tingkat Provinsi yg di adakan oleh Himmah Janapria.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 6: Kerjasama -->
+    <section id="contact" class="full-slide">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7">
+                    <h2 class="section-title">Kerjasama</h2>
+                    
+                    <div class="mt-5">
+                        <div class="row g-4">
+                            <div class="col-md-4">
+                                <h6 class="fw-bold">ALAMAT</h6>
+                                <p class="text-muted">
+                                    Tembeng Putik Kec.Wanasaba, Kab.Lomboktimur,<br>
+                                    NTB, Indonesia.
+                                </p>
+                            </div>
+                            <div class="col-md-4">
+                                <h6 class="fw-bold">TELEPON</h6>
+                                <p class="text-muted">(087749635160)</p>
+                            </div>
+                            <div class="col-md-4">
+                                <h6 class="fw-bold">EMAIL</h6>
+                                <p class="text-muted">dinaardiani686@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-5 text-center">
+                    <img src="poto satu.jpeg" alt="Dina Ardiani" class="img-fluid">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        const navLinks = document.querySelectorAll('.nav-link');
+        const slides = document.querySelectorAll('.full-slide');
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                // Hilangkan active dari semua nav
+                navLinks.forEach(l => l.classList.remove('active'));
+                // Tambah active ke yang diklik
+                link.classList.add('active');
+
+                // Sembunyikan semua slide
+                slides.forEach(slide => slide.classList.remove('active'));
+                
+                // Tampilkan slide yang dipilih
+                const slideId = link.getAttribute('data-slide');
+                document.getElementById(slideId).classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>
